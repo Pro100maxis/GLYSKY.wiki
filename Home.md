@@ -1,5 +1,9 @@
 Welcome to the GLYSKY wiki!
-## selector : 'Это селектор, служит для выбора чего-то'
+## selector 
+-Это селектор, служит для выбора чего-то'
+
+***
+
 ## DataStruct 
 это структура хранения данных  к которой есть поля 
 * 	string NLP; // ФИо
@@ -7,3 +11,5 @@ Welcome to the GLYSKY wiki!
 *	date DateDeath; //Дата смерти
 *	date DateBourn; // дата рождения
 *	string CountryBourn; // страна рождения
+
+***
