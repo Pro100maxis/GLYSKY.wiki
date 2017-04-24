@@ -1,4 +1,4 @@
-Welcome to the GLYSKY wiki!
+# Welcome to the GLYSKY wiki!
 ## selector 
 -Это селектор, служит для выбора чего-то'
 
